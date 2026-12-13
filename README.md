@@ -23,3 +23,9 @@ A responsive gradient-themed portfolio built using HTML and CSS.
 - `assets/` — profile photograph and resume
 
 No JavaScript or frontend framework is required.
+
+## Project repositories
+The linked project cards in the portfolio open their GitHub repositories in a new tab:
+- AI-Powered Productivity Workspace: https://github.com/vanapallisashivardhan/AI-powered-productivity-workspace
+- Data Cleaning & Transmission Agent: https://github.com/vanapallisashivardhan/Data-cleaning-transmission-agent
+- DataNexus AI — Fast Data Mining Workbench: https://github.com/vanapallisashivardhan/DataNexus-AI-Fast-Data-Mining-Workbench
